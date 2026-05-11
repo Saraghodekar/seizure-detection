@@ -6,9 +6,9 @@
 
 ## Overview
 
-A machine learning pipeline that classifies seizure vs. non-seizure EEG patterns using the **UCI Epileptic Seizure Recognition Dataset** — real EEG recordings from 500 subjects collected at the University of Bonn.
+A machine learning pipeline that classifies seizure vs. non-seizure EEG patterns using the **UCI Epileptic Seizure Recognition Dataset** which are real EEG recordings from 500 subjects collected at the University of Bonn.
 
-The project covers the full data science workflow: loading and cleaning real EEG data, statistical feature extraction from time-series signals, Random Forest classification, hyperparameter tuning with GridSearchCV, and evaluation with F1, ROC-AUC, and visualization.
+The project covers the full workflow: loading and cleaning real EEG data, statistical feature extraction from time-series signals, Random Forest classification, hyperparameter tuning with GridSearchCV, and evaluation with F1, ROC-AUC, and visualization.
 
 ---
 
